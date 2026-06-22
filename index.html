@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI Career Companion helps students, freshers, and career switchers create a career roadmap, prepare for interviews, analyze resumes, and land jobs.">
+  <title>AI Career Companion - Stop Guessing. Start Growing Your Career.</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Lucide Icons for clean aesthetic icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Ambient Light Source in background -->
+  <div class="hero-glow"></div>
+
+  <!-- Header / Navigation -->
+  <header>
+    <div class="container nav-container">
+      <div class="logo">
+        <i data-lucide="compass" class="text-gradient"></i>
+        <span>CareerCompanion.ai</span>
+      </div>
+      <div class="nav-actions">
+        <button class="btn btn-secondary open-survey-btn" id="nav-survey-btn">📋 Take Survey</button>
+        <a href="#waitlist" class="btn btn-primary" style="padding: 0.6rem 1.5rem; font-size: 0.9rem; margin-left: 1rem;">🚀 Join Waitlist</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1>Stop Guessing.<br><span class="text-gradient">Start Growing Your Career.</span></h1>
+      <p class="subheadline">
+        AI Career Companion helps students, freshers, and career switchers create a career roadmap, improve resumes, prepare for interviews, and land jobs faster.
+      </p>
+      <div class="hero-ctas">
+        <a href="#waitlist" class="btn btn-primary">🚀 Join Waitlist</a>
+        <button class="btn btn-secondary open-survey-btn">📋 Take Survey</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem Section -->
+  <section id="problems">
+    <div class="container">
+      <h2>Job Searching Is <span class="text-gradient">Broken</span></h2>
+      <p style="text-align: center; max-width: 600px; margin: 0 auto 3rem;">
+        Getting hired today is harder than ever. Most people struggle because they hit the same frustrating obstacles:
+      </p>
+      <div class="problem-grid">
+        <div class="card problem-card">
+          <h3>❌ Don't know what skills to learn</h3>
+          <p>Endless online courses leave you confused about what actually matters to employers.</p>
+        </div>
+        <div class="card problem-card">
+          <h3>❌ Apply to jobs blindly</h3>
+          <p>Sending hundreds of generic applications hoping something sticks rarely works.</p>
+        </div>
+        <div class="card problem-card">
+          <h3>❌ Have weak resumes</h3>
+          <p>Your resume gets rejected by automated ATS systems before a human even sees it.</p>
+        </div>
+        <div class="card problem-card">
+          <h3>❌ Fail interviews</h3>
+          <p>Lack of realistic practice makes it hard to answer role-specific technical and behavioral questions.</p>
+        </div>
+        <div class="card problem-card">
+          <h3>❌ Lose track of applications</h3>
+          <p>Spreadsheets are messy. Managing interviews, follow-ups, and offers is chaotic.</p>
+        </div>
+      </div>
+      <div class="problem-footer text-gradient">
+        The result? Months of frustration and missed opportunities.
+      </div>
+    </div>
+  </section>
+
+  <!-- Solution Section -->
+  <section id="solution">
+    <div class="container">
+      <h2>Meet Your <span class="text-gradient">AI Career Coach</span></h2>
+      <p style="text-align: center; max-width: 600px; margin: 0 auto 3rem;">
+        A single platform designed to guide you through every stage of your career transition and job search.
+      </p>
+      <div class="solution-grid">
+        <div class="card solution-card">
+          <div class="solution-icon"><i data-lucide="map"></i></div>
+          <h3>Career Roadmaps</h3>
+          <p>Get a personalized step-by-step learning plan tailored to your dream role and current skills.</p>
+        </div>
+        <div class="card solution-card">
+          <div class="solution-icon"><i data-lucide="file-text"></i></div>
+          <h3>Resume Reviews</h3>
+          <p>Instantly scan your resume and get detailed feedback to beat ATS filters and impress recruiters.</p>
+        </div>
+        <div class="card solution-card">
+          <div class="solution-icon"><i data-lucide="mic"></i></div>
+          <h3>Interview Practice</h3>
+          <p>Prepare with interactive, role-specific simulations that replicate real interview pressure.</p>
+        </div>
+        <div class="card solution-card">
+          <div class="solution-icon"><i data-lucide="calendar"></i></div>
+          <h3>Job Tracking</h3>
+          <p>Organize your pipeline from application to job offer in one easy-to-use, visual interface.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section id="how-it-works">
+    <div class="container">
+      <h2>How It Works</h2>
+      <p style="text-align: center; max-width: 600px; margin: 0 auto 3rem;">
+        Four simple steps to accelerate your job search and level up your career.
+      </p>
+      <div class="steps-container">
+        <div class="card step-card">
+          <div class="step-num">01</div>
+          <h3>Tell us your target career</h3>
+          <p>Select your dream role, whether it's UI/UX Designer, Data Analyst, Software Developer, or others.</p>
+        </div>
+        <div class="card step-card">
+          <div class="step-num">02</div>
+          <h3>AI builds your plan</h3>
+          <p>Get a custom roadmap matching your background, focusing on the skills you lack.</p>
+        </div>
+        <div class="card step-card">
+          <div class="step-num">03</div>
+          <h3>Perfect your profile</h3>
+          <p>Optimize your resume with AI suggestions and practice key interview questions.</p>
+        </div>
+        <div class="card step-card">
+          <div class="step-num">04</div>
+          <h3>Track and land the job</h3>
+          <p>Keep track of interviews, stay organized, and land your ideal role faster.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who Is It For Section -->
+  <section id="who-is-it-for">
+    <div class="container">
+      <h2>Who Is It For?</h2>
+      <div class="audience-grid">
+        <div class="card audience-card">
+          <div class="audience-avatar"><i data-lucide="graduation-cap"></i></div>
+          <h3>Students</h3>
+          <p>Find the right career path and set up a solid base early in your studies.</p>
+        </div>
+        <div class="card audience-card">
+          <div class="audience-avatar"><i data-lucide="sparkles"></i></div>
+          <h3>Fresh Graduates</h3>
+          <p>Avoid mistakes, prepare for entry-level roles, and get your first job faster.</p>
+        </div>
+        <div class="card audience-card">
+          <div class="audience-avatar"><i data-lucide="git-branch"></i></div>
+          <h3>Career Switchers</h3>
+          <p>Translate your past skills and smoothly transition into a completely new industry.</p>
+        </div>
+        <div class="card audience-card">
+          <div class="audience-avatar"><i data-lucide="briefcase"></i></div>
+          <h3>Professionals</h3>
+          <p>Assess your current trajectory, upskill, and plan your next big career move.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Future Features Section -->
+  <section id="features">
+    <div class="container">
+      <h2>Coming Soon</h2>
+      <p style="text-align: center; max-width: 600px; margin: 0 auto 3rem;">
+        We are actively developing powerful AI-driven tools to supercharge your career.
+      </p>
+      <div class="future-list">
+        <div class="future-item">
+          <div class="future-icon"><i data-lucide="check-circle-2"></i></div>
+          <span>AI Resume Analyzer</span>
+        </div>
+        <div class="future-item">
+          <div class="future-icon"><i data-lucide="check-circle-2"></i></div>
+          <span>Interview Simulator</span>
+        </div>
+        <div class="future-item">
+          <div class="future-icon"><i data-lucide="check-circle-2"></i></div>
+          <span>LinkedIn Profile Review</span>
+        </div>
+        <div class="future-item">
+          <div class="future-icon"><i data-lucide="check-circle-2"></i></div>
+          <span>Cover Letter Generator</span>
+        </div>
+        <div class="future-item">
+          <div class="future-icon"><i data-lucide="check-circle-2"></i></div>
+          <span>Career Progress Dashboard</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Waitlist Section -->
+  <section id="waitlist" class="waitlist-section">
+    <div class="waitlist-glow"></div>
+    <div class="container">
+      <div class="waitlist-content">
+        <h2>Be One of the First Users</h2>
+        <p>Join the waitlist to receive early access, exclusive tool releases, and launch updates.</p>
+        
+        <form id="waitlist-form" class="form-group">
+          <input type="email" id="waitlist-email" name="email" placeholder="Enter your email address" required>
+          <button type="submit" class="btn btn-primary">🚀 Join Waitlist</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq">
+    <div class="container">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-container">
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Is it free?</span>
+          </div>
+          <div class="faq-answer">
+            <p>Yes, AI Career Companion is completely free to use during our early access beta phase.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>When will it launch?</span>
+          </div>
+          <div class="faq-answer">
+            <p>We are currently building the first version. Early beta invites will be sent out in the coming weeks to our waitlist members.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Who is it for?</span>
+          </div>
+          <div class="faq-answer">
+            <p>It's built for students finding their path, fresh graduates starting out, career switchers transitioning, and professionals aiming to scale up.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 CareerCompanion.ai. All rights reserved. Helping you grow your career smart.</p>
+    </div>
+  </footer>
+
+  <!-- Survey Modal (Market Validation Survey) -->
+  <div class="modal" id="survey-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="close-survey"><i data-lucide="x"></i></button>
+      <h2 class="survey-title">Market Validation Survey</h2>
+      <p class="survey-desc">We would love to learn more about your career challenges. It only takes 1 minute!</p>
+      
+      <form id="survey-form">
+
+        <!-- Q1 -->
+        <div class="survey-question">
+          <label class="survey-q-label">Have you struggled to find a job?</label>
+          <div class="radio-group">
+            <label class="radio-label">
+              <input type="radio" name="struggled_job" value="Yes" required>
+              <span>Yes</span>
+            </label>
+            <label class="radio-label">
+              <input type="radio" name="struggled_job" value="No">
+              <span>No</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Q2 -->
+        <div class="survey-question">
+          <label class="survey-q-label">What is your biggest challenge?</label>
+          <div class="radio-group">
+            <label class="radio-label">
+              <input type="checkbox" name="biggest_challenge" value="Resume">
+              <span>Resume</span>
+            </label>
+            <label class="radio-label">
+              <input type="checkbox" name="biggest_challenge" value="Interviews">
+              <span>Interviews</span>
+            </label>
+            <label class="radio-label">
+              <input type="checkbox" name="biggest_challenge" value="Career Planning">
+              <span>Career Planning</span>
+            </label>
+            <label class="radio-label">
+              <input type="checkbox" name="biggest_challenge" value="Finding Jobs">
+              <span>Finding Jobs</span>
+            </label>
+            <label class="radio-label">
+              <input type="checkbox" name="biggest_challenge" value="Skill Development">
+              <span>Skill Development</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Q3 -->
+        <div class="survey-question">
+          <label class="survey-q-label">Would you pay $10/month for an AI Career Coach?</label>
+          <div class="radio-group">
+            <label class="radio-label">
+              <input type="radio" name="would_pay" value="Definitely" required>
+              <span>Definitely</span>
+            </label>
+            <label class="radio-label">
+              <input type="radio" name="would_pay" value="Maybe">
+              <span>Maybe</span>
+            </label>
+            <label class="radio-label">
+              <input type="radio" name="would_pay" value="No">
+              <span>No</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Q4 -->
+        <div class="survey-question">
+          <label class="survey-q-label">What's your dream role?</label>
+          <input type="text" class="text-field" name="dream_role" placeholder="e.g. Full Stack Developer, Product Manager" required>
+        </div>
+
+        <!-- Q5: Email -->
+        <div class="survey-question">
+          <label class="survey-q-label">Your Email Address</label>
+          <input type="email" class="text-field" name="email" placeholder="name@example.com" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Submit Survey</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification System -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
